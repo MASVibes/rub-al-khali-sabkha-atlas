@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Rub' al Khali Sabkha Atlas — MAS" src="https://raw.githubusercontent.com/MASVibes/MASVibes/main/assets/repo-header-sabkha.png" width="100%" />
+</p>
+
 # Rub' al Khali — Sabkha Floor & Steep Slope Interactive Atlas
 
 An interactive, zero-server web atlas covering **109,483 km²** of the Rub' al Khali (Empty Quarter), providing live terrain telemetry on mouse hover across three switchable geospatial layers:
