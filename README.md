@@ -26,4 +26,4 @@ An interactive, zero-server web atlas covering **109,483 km²** of the Rub' al K
 `index.html` is completely self-contained (`7.25 MB`, zero external data dependencies).
 
 ---
-**© 2026 Mukarram Ahmed Sultan (MAS). All Rights Reserved.**
+**© 2026 MAS. All Rights Reserved.**
